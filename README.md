@@ -1,9 +1,9 @@
 # Motion-Sickness-Aware Multi-Lane Lattice Planner Pro (3 Tiers, 0-Toolbox MATLAB)
 
-[![Full 3-Tier Source on Gumroad](https://img.shields.io/badge/Gumroad-Full%203--Tier%20Source%20%2434%20Early--Bird-FF90E8?style=for-the-badge&logo=gumroad&logoColor=black)](https://gumroadalbert.gumroad.com/l/anti-carsickness-lattice)
+[![Full 3-Tier Source on Gumroad](https://img.shields.io/badge/Gumroad-Full%203--Tier%20Source%20%2434%20Launch-FF90E8?style=for-the-badge&logo=gumroad&logoColor=black)](https://gumroadalbert.gumroad.com/l/anti-carsickness-lattice)
 [![Free ROS 2 Debug Skill](https://img.shields.io/badge/Free%20%240%2B-ROS%202%20Autonomy%20Debug%20Skill-22C55E?style=for-the-badge)](https://gumroadalbert.gumroad.com/l/autonomy-debug)
 
-> **Showcase & Comfort Benchmark Repository:** This public repository hosts the live 3-tier demonstration media, verified 70 km/h A/B motion-sickness benchmark (`K_MS = 0` vs `40`), and English LaTeX technical manual. Full **Pure Base MATLAB OOP (0 Paid Toolboxes) + Bundled Telemetry CSVs + Python Dark-HUD Replay** source code is available on [Gumroad ($34 Early-Bird, regularly $49)](https://gumroadalbert.gumroad.com/l/anti-carsickness-lattice).
+> **Showcase & Comfort Benchmark Repository:** This public repository hosts the live 3-tier demonstration media, verified 70 km/h A/B motion-sickness benchmark (`K_MS = 0` vs `40`), and English LaTeX technical manual. Full **Pure Base MATLAB OOP (0 Paid Toolboxes) + Bundled Telemetry CSVs + Python Dark-HUD Replay** source code is available on [Gumroad (Launch price: $34)](https://gumroadalbert.gumroad.com/l/anti-carsickness-lattice).
 
 ![Anti-Carsickness Multi-Lane Lattice Planner Live Demo](docs/media/lattice_demo.gif)
 
@@ -41,7 +41,7 @@ Measured on the identical `1,422.1 m` 3-lane highway circuit with 5 dynamic & st
 
 ## Get the Complete 3-Tier MATLAB + Python Replay Package
 
-👉 **[Download 3-Tier Anti-Carsickness Lattice Source ZIP ($34 Early-Bird)](https://gumroadalbert.gumroad.com/l/anti-carsickness-lattice)**
+👉 **[Download 3-Tier Anti-Carsickness Lattice Source ZIP (Launch price: $34)](https://gumroadalbert.gumroad.com/l/anti-carsickness-lattice)**
 
 ---
 
